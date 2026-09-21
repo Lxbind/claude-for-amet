@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(//Users/leyti/Workspace/Claude/leyti-brain/**)",
+      "Edit(//Users/leyti/Workspace/Claude/leyti-brain/**)",
+      "Write(//Users/leyti/Workspace/Claude/leyti-brain/**)",
+      "Grep(//Users/leyti/Workspace/Claude/leyti-brain/**)",
+      "Glob(//Users/leyti/Workspace/Claude/leyti-brain/**)",
+      "Bash(*Users/leyti/Workspace/Claude/leyti-brain*)",
+      "Read(//Users/leyti/Documents/Claude/leyti-brain/**)",
+      "Edit(//Users/leyti/Documents/Claude/leyti-brain/**)",
+      "Write(//Users/leyti/Documents/Claude/leyti-brain/**)",
+      "Grep(//Users/leyti/Documents/Claude/leyti-brain/**)",
+      "Glob(//Users/leyti/Documents/Claude/leyti-brain/**)",
+      "Bash(*Users/leyti/Documents/Claude/leyti-brain*)",
+      "Read(//Users/leyti/Documents/Leyti-brain/**)",
+      "Edit(//Users/leyti/Documents/Leyti-brain/**)",
+      "Write(//Users/leyti/Documents/Leyti-brain/**)",
+      "Grep(//Users/leyti/Documents/Leyti-brain/**)",
+      "Glob(//Users/leyti/Documents/Leyti-brain/**)",
+      "Bash(*Users/leyti/Documents/Leyti-brain*)",
+      "Read(//C:/Claude/leyti-brain/**)",
+      "Edit(//C:/Claude/leyti-brain/**)",
+      "Write(//C:/Claude/leyti-brain/**)",
+      "Grep(//C:/Claude/leyti-brain/**)",
+      "Glob(//C:/Claude/leyti-brain/**)",
+      "Bash(*C:/Claude/leyti-brain*)",
+      "Read(//c/Claude/leyti-brain/**)",
+      "Edit(//c/Claude/leyti-brain/**)",
+      "Write(//c/Claude/leyti-brain/**)",
+      "Grep(//c/Claude/leyti-brain/**)",
+      "Glob(//c/Claude/leyti-brain/**)",
+      "Bash(*c/Claude/leyti-brain*)"
+    ]
+  }
+}
